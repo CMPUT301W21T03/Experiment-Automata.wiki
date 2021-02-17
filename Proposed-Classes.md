@@ -10,3 +10,4 @@ Here are the following classes we propose from the problem description:
 * person
 * owner +
 * fail
+* temperature 
