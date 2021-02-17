@@ -26,5 +26,5 @@
 
 * Delete-Users-Story +
 
-Made a super simple story bored to help me see where things are kinds going. It just so you guys can kinda what I'm thinking when I thinking 
+Made a super simple story bored to help me see where things are kinds going. It just so you guys can kinda see what I'm thinking when I thinking 
 of the stories, it's in brain_storm directory for part 2. 
