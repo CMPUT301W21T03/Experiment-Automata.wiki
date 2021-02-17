@@ -1,4 +1,30 @@
 # Stories Shown (Order and final list TBD)
-Example stories in the project part II brain storm directory. 
-The one included there is simply the way I would think the story should go for each. 
-Of course I vote for mine +
+
+* Login-Story +
+
+* Edit-Experiment-Story +
+
+* Add-Post-Story +
+
+* Edit-Post-Story +
+
+* Add-Experiment-Story +
+
+* Edit-Experiment-Story +
+
+* Make-User-Story +
+
+* Subscribe-Story +
+
+* Subscriptions-Story +
+
+* Make-User-Story + 
+
+* Make-Location-Story +
+
+* Make-QR-Story +
+
+* Delete-Users-Story +
+
+Made a super simple story bored to help me see where things are kinds going. It just so you guys can kinda what I'm thinking when I thinking 
+of the stories, it's in brain_storm directory for part 2. 
