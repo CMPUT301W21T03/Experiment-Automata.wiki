@@ -1,15 +1,38 @@
 Here are the following classes we propose from the problem description:
-* success 
-* value 
-* interest 
-* series 
-* trial
-    * crowd-sourced tests: counts (how many did you see), binomial trials (pass fail), non-negative integer counts (each trial has 0 or more), measurement trials (like the temperature)
-* record 
-* experimenter 
-* person
-* owner 
-* fail
-* temperature 
+* success -
+* value -
+* interest -
+* series -
+* record -
+* experimenter - 
+* person +
+* fail -
+* temperature - 
 
-============================================USER STORIES======================================
+* Owner-Class +
+
+* Rules-Class +
+
+* Crowed-Experimenter-Class + 
+
+* Subscription-Class +
+
+* Story-From-Class +
+
+* Questions-Class +
+
+* Experiment-Class +
+
+* Trial-Class +
+			
+* Counts-Class +
+		
+* Natural-Count-Class +
+			
+* Binomial-Class +
+		
+* Measurement-Class + 
+
+* QR-Code-Generator-Class + 
+
+* Location-Class +
