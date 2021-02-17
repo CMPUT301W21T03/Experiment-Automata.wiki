@@ -1,11 +1,11 @@
 Here are the following classes we propose from the problem description:
 * success ++
-* value - 
+* value - -
 * interest -- 
 * series ++
-* trial
-* record
-* experimenter
+* trial +
+* record 
+* experimenter +
 * person
-* owner
+* owner +
 * fail
