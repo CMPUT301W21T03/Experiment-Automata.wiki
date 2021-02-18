@@ -19,5 +19,5 @@ Here are the following classes we propose from the problem description:
 * Histogram-Class +++
 * Plot-Class ++
 * Stat-Summary-Class ++
-* Contact-Information-Class -
+* Contact-Information-Class -+
 * Search-Class -+
