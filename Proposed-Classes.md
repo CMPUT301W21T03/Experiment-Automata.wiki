@@ -2,11 +2,10 @@ Here are the following classes we propose from the problem description:
 * experimenter -++++
 * person +-+--
 * Owner-Class +++++
-* Rules-Class +--- ************
 * Crowd-Experimenter-Class ++++
 * Subscription-Class +++-+
 * Questions-Class +++++
-* Replies-Class +-+ **********
+* Replies-Class +-+++
 * Experiment-Class +++-+
 * Trial-Class +++++
 * Counts-Class +++++
