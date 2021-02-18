@@ -27,7 +27,7 @@ He will reply to messages in chat but won't look at it very often, we are better
 
 We can use whatever tools we want to create these. Auto-generated UML is bad according to Aaron. 
 
-## February 16, 2020
+## February 16, 2021
 Started off talking about the backlog, thought of using GitHub projects and issues to create it. 
 
 We created 4 columns in the project for todo, in progress, awaiting review, and done (all pretty self-explanatory).
@@ -43,9 +43,31 @@ We began using the wiki to keep track of our proposed classes. Everyone will vot
 
 We also decided it would be easiest to use one account for Figma.
 
-Action items:
+### Action items:
 - Everyone vote on the wiki for the proposed classes. These will be reviewed together.
 
 - Storyboard pages will be voted on as well. Same process as proposed classes (wiki will be created).
 
-Plan to meet on Thursday (Feb 16) at 2pm
+Plan to meet on Thursday (Feb 16) at 2 pm
+
+## February 18, 2021
+
+Went through the proposed classes first and narrowed down the list based on what we think makes sense
+
+Question about if we need a signup screen too that Fred will ask to the forum.
+
+Next, we delegated the deliverables into 3 groups.
+
+The first group is designing the UML diagram (Justin and Jordan).
+
+The second group is Storyboards & UI Mockup (Gino and Dan).
+
+The third group is Product backlog (Nick and Fred).
+
+We plan to meet next during our lab session just before 7 pm with each other and then with the TA. 
+We also want to meet on Thursday as a final check-in before we submit.
+
+### Action Items:
+- Justin and Jordan will work on the UML and have the first draft done for Tuesday (02/23)
+- Gino and Dan will work on the UI and the Storyboard through Figma and have the first draft done for Tuesday (02/23)
+- Nick and Fred will work on the Product Backlog and have the first draft done for Tuesday (02/23)
