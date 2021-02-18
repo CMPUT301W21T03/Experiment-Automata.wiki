@@ -1,8 +1,8 @@
 # Stories Shown (Order and final list TBD)
 
-* Login-Story +
+* Login-Story +  (should include contact information) 
 
-* Edit-Experiment-Story +
+* Edit-Experiment-Story + 
 
 * Add-Post-Story +
 
@@ -25,6 +25,10 @@
 * Make-QR-Story +
 
 * Delete-Users-Story +
+
+* Publish-Users-Story 
+
+* Unpublish-Users-Story
 
 Made a super simple story bored to help me see where things are kinds going. It just so you guys can kinda see what I'm thinking when I thinking 
 of the stories, it's in brain_storm directory for part 2. 
