@@ -20,4 +20,4 @@ Here are the following classes we propose from the problem description:
 * Plot-Class ++
 * Stat-Summary-Class ++
 * Contact-Information-Class -
-* Search-Class -
+* Search-Class -+
