@@ -15,9 +15,9 @@ Here are the following classes we propose from the problem description:
 * Measurement-Class +++++
 * QR-Code-Generator-Class +++++
 * Location-Class +++++
-* QR-Code-Reader-Class ++
-* Histogram-Class ++
-* Plot-Class +
+* QR-Code-Reader-Class +++
+* Histogram-Class +++
+* Plot-Class ++
 * Stat-Summary-Class ++
-* Contact-Information-Class 
-* Search-Class
+* Contact-Information-Class -
+* Search-Class -
