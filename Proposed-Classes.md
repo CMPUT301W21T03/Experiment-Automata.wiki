@@ -1,20 +1,12 @@
 Here are the following classes we propose from the problem description:
-* success ----
-* value -+--
-* interest -----
-* series -----
-* record -----
 * experimenter -++++
 * person +-+--
-* fail -----
-* temperature ----+
 * Owner-Class +++++
-* Rules-Class +--
+* Rules-Class +--- ************
 * Crowd-Experimenter-Class ++++
 * Subscription-Class +++-+
-* Story-From-Class +---
 * Questions-Class +++++
-* Replies-Class +-+
+* Replies-Class +-+ **********
 * Experiment-Class +++-+
 * Trial-Class +++++
 * Counts-Class +++++
