@@ -1,8 +1,6 @@
 # Stories Shown (Order and final list TBD)
 
-* Login-Story +  (should include contact information) 
-
-* Edit-Experiment-Story + 
+* Login-Story +  (should include contact information)
 
 * Add-Post-Story +
 
