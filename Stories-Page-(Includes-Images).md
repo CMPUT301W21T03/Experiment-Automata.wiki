@@ -35,7 +35,7 @@
 Made a super simple story bored to help me see where things are kinds going. It just so you guys can kinda see what I'm thinking when I thinking 
 of the stories, it's in brain_storm directory for part 2. 
 
-![](https://github.com/CMPUT301W21T03/Experiment-Automata/tree/main/doc/super_basic_story.png)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/super_basic_story.png)
 
 Through working on the Storyboard and looking at the specs I've noticed a couple of small caveats with listing experiments.
 1. View all published experiments so that they can be subscribed to by a user
