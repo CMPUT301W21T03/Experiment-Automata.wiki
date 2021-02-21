@@ -1,6 +1,9 @@
 # Stories Developed
 
-## Initial Iteration  
+Story development will be done through the github scrum board and official changes and documentation for each 
+will be maintained here. This is done avoid having a billion screenshots whenever a change occurs. (if everyone agrees)
+
+## Initial Iteration 
 
 * Login-Story +  (should include contact information) 
 
@@ -45,3 +48,5 @@ Through working on the Storyboard and looking at the specs I've noticed a couple
 3. View subscribed experiments (already in stories) 
 
 With this in mind we likely need a main page as well to tie all those pages together. May also dump viewing/editing your own profile there. I'm not completely committed to this idea so I wont add it but I'd like to bring it up for discussion.
+
+### Final Result Part II 
