@@ -38,7 +38,7 @@ will be maintained here. This is done to avoid having a billion screenshots when
 * View-My-Experiments
 
 Made a super simple story bored to help me see where things are kinds going. It just so you guys can kinda see what I'm thinking when I thinking 
-of the stories, it's in brain_storm directory for part 2. 
+of the stories, it's in document directory. 
 
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/super_basic_story.png)
 
