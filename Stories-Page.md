@@ -1,7 +1,7 @@
 # Stories Developed
 
 Story development will be done through the github scrum board and official changes and documentation for each 
-will be maintained here. This is done avoid having a billion screenshots whenever a change occurs. (if everyone agrees)
+will be maintained here. This is done to avoid having a billion screenshots whenever a change occurs. (if everyone agrees)
 
 ## Initial Iteration 
 
