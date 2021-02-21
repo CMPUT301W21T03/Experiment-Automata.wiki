@@ -28,7 +28,7 @@
 
 * Unpublish-Users-Story
 
-* View-All-Experiments
+* View-Published-Experiments
 
 * View-My-Experiments
 
@@ -38,6 +38,6 @@ of the stories, it's in brain_storm directory for part 2.
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/project_part_2_story_brain_storm/super_basic_story.PNG)
 
 Through working on the Storyboard and looking at the specs I've noticed a couple of small caveats with listing experiments.
-1. View all experiments so that they can be subscribed to by a user
+1. View all published experiments so that they can be subscribed to by a user
 2. View all my experiments so that I can see my own unpublished experiments
 3. View subscribed experiments (already in stories) 
