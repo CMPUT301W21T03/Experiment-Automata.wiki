@@ -1,6 +1,6 @@
 # Stories Developed
 
-## Iteration Initial Iteration  
+## Initial Iteration  
 
 * Login-Story +  (should include contact information) 
 
