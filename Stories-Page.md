@@ -1,4 +1,6 @@
-# Stories Shown (Order and final list TBD)
+# Stories Developed
+
+# Iteration Initial Iteration  
 
 * Login-Story +  (should include contact information) 
 
