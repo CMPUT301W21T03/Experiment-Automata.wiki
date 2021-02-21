@@ -41,3 +41,5 @@ Through working on the Storyboard and looking at the specs I've noticed a couple
 1. View all published experiments so that they can be subscribed to by a user
 2. View all my experiments so that I can see my own unpublished experiments
 3. View subscribed experiments (already in stories) 
+
+With this in mind we likely need a main page as well to tie all those pages together. May also dump viewing/editing your own profile there. I'm not completely committed to this idea so I wont add it but I'd like to bring it up for discussion.
