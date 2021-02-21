@@ -1,6 +1,6 @@
 # Stories Shown (Order and final list TBD)
 
-* Login-Story +  (should include contact information) - Should we really include contact info for login? Login vs some kind of create user?
+* Login-Story +  (should include contact information) 
 
 * Add-Post-Story +
 
