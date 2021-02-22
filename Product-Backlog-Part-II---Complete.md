@@ -1,5 +1,7 @@
 # Final Result for Part 2
 
+## Formula Proposed (2 * number of hours expected) + risk_level(-1(easy), 0(medium), 10(hard)) -- Haven't applied yet will when we meet again 
+
 ### View-Current-Published-Experiments-Story #23
 Rationale:
 The current user might wish to view all active experiments. Here the current user will be to see experiments that they might not have been subscribed to. The goal of this is that users are able to discover new experiments that they may want to collect data for.
