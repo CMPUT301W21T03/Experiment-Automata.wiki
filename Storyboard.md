@@ -9,3 +9,5 @@ Storyboard done through figma. Notes, observations and drafts will be recorded h
 
 * Does trial have more parameters that need viewing?
 * Review what experiment list view shows per experiment. Description is the experiment name? Should status be shown?
+* Experiment search function
+* Do we need experiment keywords? (for search)
