@@ -1,11 +1,13 @@
-# Product Backlog 
-1. 
-2. 
+# Project Section 2 Responsibilities 
 
-# UML
+### Product Backlog 
+1. fbonilla - Built and edited stories and their descriptions 
+2. nnissen - Built and edited stories and their descriptions 
+
+### UML
 1. 
 2.
 
-# Story board
+### Story board
 1.
 2. 
