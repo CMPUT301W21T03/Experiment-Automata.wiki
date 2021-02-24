@@ -5,24 +5,31 @@
 
 ## My Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/My%20Experiments.png)
+Lists all the current users experiments. An experiment can be published/unpublished by clicking on the eye icon. New experiments can be created by pressing the "+" button in the bottom right corner. The experiment can be viewed by clicking on the experiment.
 
 ## Subscriptions
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Subscriptions.png)
+Lists all the current user's subscribed experiments.
 
 ## Published Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Published%20Experiments.png)
+Lists all published experiments from all users.
 
 ## Edit/Add Experiment
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Experiment.png)
+Dialog that appears when a new experiment is created or an existing experiment is modified.
 
 ## Search Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Search%20Experiments.png)
+Interface that is used to search through experiments.
 
 ## Discussion
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Discussion.png)
+Discussion page for a particular experiment. Contains questions and answers from users.
 
-## Add Question
+## Add Question/Answer
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Question.png)
+dialog that appears when a question or answer is modified.
 
 ## View Experiment (Experimenter)
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment%20(Experimenter).png)
