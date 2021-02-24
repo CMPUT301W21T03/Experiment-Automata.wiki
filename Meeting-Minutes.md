@@ -71,3 +71,38 @@ We also want to meet on Thursday as a final check-in before we submit.
 - Justin and Jordan will work on the UML and have the first draft done for Tuesday (02/23)
 - Gino and Dan will work on the UI and the Storyboard through Figma and have the first draft done for Tuesday (02/23)
 - Nick and Fred will work on the Product Backlog and have the first draft done for Tuesday (02/23)
+
+## February 23, 2021
+
+Quickly met up before seeing the TA to review everyone's work. 
+
+Our project backlog is in the project tab. Apparently, Hindle suggested having a photo of this in our wiki,
+but all the cards are always visible in the project tab. We will ask about this when meeting with the TA.
+
+Also talked about the UML diagram, decided to create a trial factory, make the experiment an abstract class for
+all other experiments. Experiments themselves should keep track of if they are published or not.
+
+Quickly reviewed the storyboard too with like 4 minutes left.
+
+Then met with TA. Explained what we found when discussing beforehand as well. Look at US 04.01.01 for what every one of them should look like. Need multiple screenshots (of the kanban board) in the wiki to show that all of them are in the todos and he wants to see the state of the backlog before we start working. The screenshots should show every user story. 
+
+UML does not need any front end, the classes we have now are good. Ensure we have access modifiers for pretty much everything. (possibly add keyword attr to experiments too).
+
+For the storyboard, have a description for all the main screens (i.e. functionality) and also show how the screens connect to each other.
+
+In wiki when describing what we did, say 'the pair did ... and they plan to do ... next.'
+
+Better to start building the prototype early than to wait. 
+
+Post TA meeting: Quickly discussed what everyone would do before Thursday
+
+###Action Items:
+- Gino and Dan will make final edits to the storyboard & create images w/ paragraphs for the wiki
+
+- Jordan and Justin will make final changes to UML based on feedback
+
+- Nick and Fred will add needed images to the wiki.
+
+- Everyone will begin organizing their stuff in the doc directory
+
+Next meeting: Thursday, Feb 23
