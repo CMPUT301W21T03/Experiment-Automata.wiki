@@ -21,5 +21,5 @@ The issues listed in the In-Progress column are not ordered. If an issue is bloc
 The waiting review column can be ordered. Reviewers should start with the top most issue. If something is a priority it can be moved to the top and should be reviewed next. 
 
 ### Current Screenshots 
-Most pressing at the top and lest pressing at the bottom.
+Most pressing at the top and least pressing at the bottom.
 ![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/product_backlog_current_snip.PNG)
