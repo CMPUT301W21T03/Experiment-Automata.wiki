@@ -6,6 +6,6 @@
 1. 
 2.
 
-# Story bored
+# Story board
 1.
 2. 
