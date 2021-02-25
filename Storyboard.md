@@ -2,19 +2,19 @@
 
 ## Hamburger Menu Open
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Hamburger%20Menu%20Open.png)\
-Menu that appears when the triple horizontal line button is pressed on the nav bar. Users can access the 3 experiment list pages and their own user profile from this menu.
+Menu that appears when the triple horizontal line button is pressed on the nav bar. Users can access the 3 experiment list pages and their own user profile from this menu. This serves as a "main page" that can be accessed from anywhere in the application to more quickly switch to different experiments.
 
 ## My Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/My%20Experiments.png)\
-Lists all the current users experiments. An experiment can be published/unpublished by clicking on the eye icon. New experiments can be created by pressing the "+" button in the bottom right corner. The experiment can be viewed by clicking on the experiment.
+Lists all the current users experiments. An experiment can be easily published/unpublished by clicking on the eye icon. New experiments can be created by pressing the "+" button in the bottom right corner. The experiment can be viewed by clicking on the experiment. Since the owner of those experiments shown by the definition of this page has to be the current user, we do not display them in this view.
 
 ## Subscriptions
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Subscriptions.png)\
-Lists all the current user's subscribed experiments.
+Lists all the current user's subscribed experiments. Shows the description, owner, and the status of the experiment (colour-coded).
 
 ## Published Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Published%20Experiments.png)\
-Lists all published experiments from all users.
+Lists all published experiments from all users. Shows the description, owner, and the status of the experiment (colour-coded).
 
 ## Edit/Add Experiment
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Experiment.png)\
