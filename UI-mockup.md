@@ -8,3 +8,4 @@ UI mockup done through figma. Notes, observations and drafts will be recorded he
 ## Current Issues
 
 * Does trial have more parameters that need viewing?
+* How do we open read/write for QR code?
