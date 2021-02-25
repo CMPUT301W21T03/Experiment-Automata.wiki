@@ -9,7 +9,7 @@ Also designates what needs to be done by each user.
 # Product Backlog
 
 Description and list of the items that need to be done and their current stage. 
-[Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects)
+[Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects/1)
 [Description of the General Layout](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Product-Backlog)
 
 # Proposed Classes
