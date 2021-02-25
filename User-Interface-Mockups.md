@@ -40,7 +40,7 @@ Warning dialog that appears when an experimenter makes a new trial on an experim
 
 ## View Experiment (Owner)
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment%20(Owner).png)\
-Page for viewing an experiment as an Owner. This page is a scrollView. Functionality is the same as the Experimenter version except the subscribe button is replaced by a button for editing the experiment and Trials submitted by experimenters are shown in a list at the bottom of the page where the owner can accept/reject submissions.
+Page for viewing an experiment as an Owner. This page is a scrollView. Functionality is the same as the Experimenter version except the subscribe button is replaced by a button for editing the experiment (which opens up a dialog) and trials submitted by experimenters are shown in a list at the bottom of the page where the owner can accept/reject submissions with the checkbox.
 
 ## View Locations
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Locations.png)\
