@@ -1,6 +1,6 @@
 ## Location
 
-For this project we are maintaining the Product Backlog via Github Issues and Projects Kanban. The two are linked so that changes in one should be reflected in the other. 
+For this project we are maintaining the Product Backlog via [Github Issues and Projects Kanban](https://github.com/CMPUT301W21T03/Experiment-Automata/projects/1). The two are linked so that changes in one should be reflected in the other. 
 
 ## Format
 
