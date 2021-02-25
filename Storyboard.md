@@ -33,7 +33,7 @@ dialog that appears when a question or answer is modified.
 
 ## View Experiment (Experimenter)
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment%20(Experimenter).png)\
-Page for viewing an experiment as an experimenter. Discussion, QR/bar code generation/scanning, trial locations map view and subscribing are all done from this page. Statistical summaries are also shown on this page.
+Page for viewing an experiment as an experimenter. Discussion, QR/bar code generation/scanning, trial locations map view and subscribing are all done from this page. Statistical summaries are also shown on this page. A new trial can be started by the experimenter by pressing on the "+" icon in the bottom right corner.
 
 ## View Experiment: Location Warning
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment_%20Location%20warning.png)\
@@ -49,24 +49,32 @@ Page with a map containing pins where all the trial locations are, if location l
 
 ## Record Count-Based Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Count-Based%20Trial.png)\
+Page for creating a new count-based trial. When the confirm button is pressed, the trial will show up on the owners experiment view page for review. This is the same for all record trial pages.
 
 ## Record Binomial Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Binomial%20Trial.png)\
+Page for creating a new binomial trial.
 
 ## Record Measurement Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Measurement%20Trial.png)\
+Page for creating a new Measurement Trial.
 
 ## Record Non-neg Int Count Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Non-neg%20int%20count%20Trial.png)\
+Page for creating a new non negative integer count trial.
 
 ## Make QR Code
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Make%20QR%20Code.png)\
+Dialog that displays a QR code for sharing an experiment.
 
 ## Scan QR Code
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Scan%20QR%20Code.png)\
+Page for scanning a QR code or barcode.
 
 ## User Profile
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/User%20Profile.png)\
+Page displaying a users profile. Contains their username, email and phone number. The person who owns the profile can edit their own contact information.
 
 ## Edit Contact Info
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Contact%20Info.png)\
+Dialog that appears when a person edits their own profile contact info.
