@@ -2,6 +2,7 @@
 
 ## Hamburger Menu Open
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Hamburger%20Menu%20Open.png)
+Menu that appears when the triple horizontal line button is pressed on the nav bar. Users can access the 3 experiment list pages and their own user profile from this menu.
 
 ## My Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/My%20Experiments.png)\
