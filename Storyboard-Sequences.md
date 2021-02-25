@@ -1,5 +1,3 @@
-# UI Mockup
-
 UI mockup done through figma. Notes, observations and drafts will be recorded here.
 
 ## Current Version 
