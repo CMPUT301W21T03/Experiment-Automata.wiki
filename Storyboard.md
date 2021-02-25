@@ -17,7 +17,7 @@ Lists all published experiments from all users.
 
 ## Edit/Add Experiment
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Experiment.png)\
-Dialog that appears when a new experiment is created or an existing experiment is modified.
+Dialog that appears when a new experiment is created or an existing experiment is modified. Description, minimum number of trials, trial type, local, location logging and whether new trials are being accepted can all be specified here.
 
 ## Search Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Search%20Experiments.png)\
@@ -33,15 +33,19 @@ dialog that appears when a question or answer is modified.
 
 ## View Experiment (Experimenter)
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment%20(Experimenter).png)\
+Page for viewing an experiment as an experimenter. Discussion, QR/bar code generation/scanning, trial locations map view and subscribing are all done from this page. Statistical summaries are also shown on this page.
 
 ## View Experiment: Location Warning
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment_%20Location%20warning.png)\
+Warning dialog that appears when an experimenter makes a new trial on an experiment that has location logging enabled.
 
 ## View Experiment (Owner)
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment%20(Owner).png)\
+Page for viewing an experiment as an Owner. This page is a scrollView. Functionality is the same as the Experimenter version except the subscribe button is replaced by a button for editing the experiment and Trials submitted by experimenters are shown in a list at the bottom of the page where the owner can accept/reject submissions.
 
 ## View Locations
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Locations.png)\
+Page with a map containing pins where all the trial locations are, if location logging is enabled.
 
 ## Record Count-Based Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Count-Based%20Trial.png)\
