@@ -4,7 +4,7 @@ Menu that appears when the triple horizontal line button is pressed on the nav b
 
 ## My Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/My%20Experiments.png)\
-Lists all the current users experiments. An experiment can be easily published/unpublished by clicking on the eye icon. New experiments can be created by pressing the "+" button in the bottom right corner. The experiment can be viewed by clicking on the experiment. Since the owner of those experiments shown by the definition of this page has to be the current user, we do not display them in this view.
+Lists all the current users experiments. An experiment can be easily published/unpublished by clicking on the eye icon. If the eye is a dark grey and not crossed, the experiment is published. If the eye is a light grey and is crossed, the experiment is unpublished. New experiments can be created by pressing the "+" button in the bottom right corner. The experiment can be viewed by clicking on the experiment. Since the owner of those experiments shown by the definition of this page has to be the current user, we do not display them in this view.
 
 ## Subscriptions
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Subscriptions.png)\
@@ -12,31 +12,31 @@ Lists all the current user's subscribed experiments. Shows the description, owne
 
 ## Published Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Published%20Experiments.png)\
-Lists all published experiments from all users. Shows the description, owner, and the status of the experiment (colour-coded).
+Lists all published experiments from all users. Shows the description, owner, and status of the experiment (colour-coded).
 
 ## Edit/Add Experiment
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Experiment.png)\
-Dialog that appears when a new experiment is created or an existing experiment is modified. Description, minimum number of trials, trial type, local, location logging and whether new trials are being accepted can all be specified here.
+Dialog appears when a new experiment is created or an existing experiment is modified. Description, the minimum number of trials, trial type, local, location logging and whether new trials are being accepted can all be specified here. Changes take effect after the ok button is pressed. No changes occur if the cancel button is pressed.
 
 ## Search Experiments
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Search%20Experiments.png)\
-Interface that is used to search through experiments.
+Interface that is used to search through experiments. A search query is performed when the user presses the enter/send button on their keyboard. There is an X that when pressed, deletes the search text that has been typed. If nothing is typed, then no search will occur when the user pressed the enter/send button on their keyboard.
 
 ## Discussion
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Discussion.png)\
-Discussion page for a particular experiment. Contains questions and answers from users.
+Discussion page for a particular experiment. Contains questions and answers from users. The + button will add a new question. To answer a question, the user presses the reply button on the specific question.
 
 ## Add Question/Answer
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Question.png)\
-dialog that appears when a question or answer is modified.
+Dialog that appears when a question or answer is created.
 
 ## View Experiment (Experimenter)
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment%20(Experimenter).png)\
-Page for viewing an experiment as an experimenter. Discussion, QR/bar code generation/scanning, trial locations map view and subscribing are all done from this page. Statistical summaries are also shown on this page. A new trial can be started by the experimenter by pressing on the "+" icon in the bottom right corner.
+Page for viewing an experiment as an experimenter. Discussion, QR/bar code generation/scanning, trial locations map view and subscribing are all done from this page. The heart button colour shows if you're subscribed. If subscribed, the colour will be a dark grey like the rest, else, the colour will be a light grey different from the other icon colours. Statistical summaries are also shown on this page. A new trial can be started by the experimenter by pressing on the "+" icon in the bottom right corner.
 
 ## View Experiment: Location Warning
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment_%20Location%20warning.png)\
-Warning dialog that appears when an experimenter makes a new trial on an experiment that has location logging enabled.
+Warning dialog that appears when an experimenter makes a new trial on an experiment that has location logging enabled. Important for privacy concerns.
 
 ## View Experiment (Owner)
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Experiment%20(Owner).png)\
