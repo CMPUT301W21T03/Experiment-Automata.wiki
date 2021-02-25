@@ -96,7 +96,7 @@ Better to start building the prototype early than to wait.
 
 Post TA meeting: Quickly discussed what everyone would do before Thursday
 
-###Action Items:
+### Action Items:
 - Gino and Dan will make final edits to the storyboard & create images w/ paragraphs for the wiki
 
 - Jordan and Justin will make final changes to UML based on feedback
@@ -105,4 +105,4 @@ Post TA meeting: Quickly discussed what everyone would do before Thursday
 
 - Everyone will begin organizing their stuff in the doc directory
 
-Next meeting: Thursday, Feb 23
+Next meeting: Thursday, Feb 25
