@@ -9,23 +9,22 @@ Also designates what needs to be done by each user.
 # Product Backlog
 
 Description and list of the items that need to be done and their current stage. 
-[https://github.com/CMPUT301W21T03/Experiment-Automata/projects](Product Backlog)
-[https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Product-Backlog](Description of the General Layout)
+[Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects)
+[Description of the General Layout](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Product-Backlog)
 
 # Proposed Classes
 
 Class design and architecture planning at the early stages of development.
-[https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Proposed-Classes](Early Meeting Architecture Design )
+[Early Meeting Architecture Design](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Proposed-Classes)
 
 # Responsibilities Layout
 
 Who did what and when for each stage/deliverable. 
-[https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Responsibilities-Layout](Workload Distributes with Category Layout)
+[Workload Distributes with Category Layout](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Responsibilities-Layout)
 
 # Storyboard
 
-Current Storyboard current layout and anticipated final outlook. 
-[Storyboard](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Storyboard-Sequences)  
+[Current Storyboard current layout and anticipated final outlook](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Storyboard-Sequences)  
 
 # UI mockup
 [Current UI and their descriptions!](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
