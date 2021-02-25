@@ -4,7 +4,7 @@ Welcome to the Experiment-Automata wiki!
 
 We describe what happens at each meeting keeping track of what needs to be done. 
 Also designates what needs to be done by each user. 
-(https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes)[Meeting Minutes]
+[Meeting Minutes](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes)
 
 # Product Backlog
 
