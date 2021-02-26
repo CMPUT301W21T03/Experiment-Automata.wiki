@@ -105,4 +105,11 @@ Post TA meeting: Quickly discussed what everyone would do before Thursday
 
 - Everyone will begin organizing their stuff in the doc directory
 
-Next meeting: Thursday, Feb 25
+## Febraury 25, 2020
+
+Just checked in with everyone, modified how the QR code worked in the storyboard due to a misunderstanding of its usage.
+
+Modifications made to UML as discussed in the last meeting.
+
+Wiki page updated to be easier for grading (i.e. grouping deliverables under one section and creating a home page).
+
