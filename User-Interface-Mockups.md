@@ -77,3 +77,18 @@ Displays a users profile. Contains their username, email and phone number. The p
 ## Edit Contact Info
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Contact%20Info.png)\
 Dialog that appears when a person edits their own profile contact info.
+
+## Review Trial (Binomial)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial.png)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial%20loc.png)
+
+## Review Trial (Count Based)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Count%20Based%20Trial%20loc.png)
+
+## Review Trial (Measurement)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial.png)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial%20loc.png)
+
+## Review Trial (Non-Negative Integer Count)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non-neg%20int%20count%20Trial.png)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non%20Negative%20Int%20Count%20Loc.png)
