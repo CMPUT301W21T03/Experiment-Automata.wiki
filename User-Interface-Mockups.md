@@ -88,6 +88,7 @@ Shows the information pertaining to a binomial trial. Shows location pin on a ma
 
 ## Count Based
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Count%20Based%20Trial%20loc.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Count-Based%20Trial.png" width="300"/>
 
 Shows the information pertaining to a count based trial. Shows location pin on a map if location was enabled for the experiment.
 
