@@ -44,35 +44,35 @@ Page for viewing an experiment as an Owner. This page is a scrollView. Functiona
 
 ## View Locations
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Locations.png)\
-Page with a map containing pins where all the trial locations are, if location logging is enabled.
+Page with a map containing pins where all the trial locations, if location logging is enabled.
 
 ## Record Count-Based Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Count-Based%20Trial.png)\
-Page for creating a new count-based trial. When the confirm button is pressed, the trial will show up on the owners experiment view page for review. This is the same for all record trial pages.
+Page for creating a new count-based trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Binomial Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Binomial%20Trial.png)\
-Page for creating a new binomial trial.
+Page for creating a new binomial trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Measurement Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Measurement%20Trial.png)\
-Page for creating a new Measurement Trial.
+Page for creating a new Measurement Trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Non-neg Int Count Trial
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Non-neg%20int%20count%20Trial.png)\
-Page for creating a new non negative integer count trial.
+Page for creating a new non-negative integer count trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Make QR Code
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Make%20QR%20Code.png)\
 Dialog that displays a QR code for sharing an experiment.
 
-## Scan QR Code
+## Scan QR/Barcode Code
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Scan%20QR%20Code.png)\
-Page for scanning a QR code or barcode.
+Opens the native camera app of the user's phone to take a photo of the QR/Barcode.
 
 ## User Profile
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/User%20Profile.png)\
-Page displaying a users profile. Contains their username, email and phone number. The person who owns the profile can edit their own contact information.
+Displays a users profile. Contains their username, email and phone number. The person who owns the profile can edit their own contact information by pressing the edit button.
 
 ## Edit Contact Info
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Contact%20Info.png)\
