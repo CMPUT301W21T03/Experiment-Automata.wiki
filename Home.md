@@ -8,18 +8,18 @@ Description and list of the items that need to be done and their current stage.
 [Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects/1)
 [Description of the General Layout](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Product-Backlog)
 
-### Proposed Classes
+### UI mockup
+[Current UI and their descriptions!](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
 
-Class design and architecture planning at the early stages of development.
-[Early Meeting Architecture Design](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Proposed-Classes)
+### UML Diagram
+UML diagram for our app.
+[UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML)
 
 
 ### Storyboard
 
 [Current Storyboard current layout and anticipated final outlook](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Storyboard-Sequences)  
 
-### UI mockup
-[Current UI and their descriptions!](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
 
 # Other
 
