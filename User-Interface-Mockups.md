@@ -78,17 +78,19 @@ Displays a users profile. Contains their username, email and phone number. The p
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Contact%20Info.png" width="300"/>\
 Dialog that appears when a person edits their own profile contact info.
 
-## Review Trial (Binomial)
+# Review Trial
+
+## Binomial
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial%20loc.png" width="300"/>
 
-## Review Trial (Count Based)
+## Count Based
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Count%20Based%20Trial%20loc.png" width="300"/>
 
-## Review Trial (Measurement)
+## Measurement
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial%20loc.png" width="300"/>
 
-## Review Trial (Non-Negative Integer Count)
+## Non-Negative Integer Count
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non-neg%20int%20count%20Trial.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non%20Negative%20Int%20Count%20Loc.png" width="300"/>
