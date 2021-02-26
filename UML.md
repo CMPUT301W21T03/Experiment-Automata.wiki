@@ -2,15 +2,15 @@
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/uml/UML.png)
 
 ## List of Classes
-- Experimenter
-- Subscription
+- Experimenter (Note: we plan on hashing each Experiment with an integer to easily access them). 
+- Subscription 
 - Question
 - Reply
 - QuestionController
-- Experiment
+- Experiment (Abstract) 
 - ___Experiment (for each of the 4 experiment types)
-- StatSummary
-- Trial
+- StatSummary (Note: For each of the experiments, we plan on calling methods in StatSummary in order to get stats of the experiment) 
+- Trial (Abstract)
 - ___Trial (for each of the 4 trial types)
 - QRCode
 - QRCodeGenerator
