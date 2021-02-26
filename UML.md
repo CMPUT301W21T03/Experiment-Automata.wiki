@@ -1,17 +1,25 @@
 ![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/UML/UML.png)
 
 ## List of Classes
-- Experiment
-- Trial
-- Location
-- Trial
-- QRCode
+- Experimenter
+- Subscription
 - Question
 - Reply
-- Subscription
-- ContactInformtion
-- ___Trial (for each of the 4 trial types)
+- QuestionController
+- Experiment
 - ___Experiment (for each of the 4 experiment types)
-- Experimenter
-- TrialFactory
-- FactoryPattern
+- StatSummary
+- Trial
+- ___Trial (for each of the 4 trial types)
+- QRCode
+- QRCodeGenerator
+- QRCodeReader
+- Location
+- ContactInformtion
+- SearchController
+
+## Interfaces
+Graph
+
+## Enums
+- ExperimentType
