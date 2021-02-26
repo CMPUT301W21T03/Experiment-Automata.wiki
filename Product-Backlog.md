@@ -23,3 +23,9 @@ The waiting review column can be ordered. Reviewers should start with the top mo
 ### Current Screenshots 
 Most pressing at the top and least pressing at the bottom.
 ![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/product_backlog_current_snip.PNG)
+![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/p2.PNG)
+![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/p3.PNG)
+![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/p4.PNG)
+![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/p5.PNG)
+![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/p6.PNG)
+![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/p7.PNG)
