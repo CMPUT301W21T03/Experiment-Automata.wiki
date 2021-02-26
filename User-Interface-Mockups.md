@@ -84,13 +84,21 @@ Dialog that appears when a person edits their own profile contact info.
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial%20loc.png" width="300"/>
 
+Shows the information pertaining to a binomial trial. Shows location pin on a map if location was enabled for the experiment.
+
 ## Count Based
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Count%20Based%20Trial%20loc.png" width="300"/>
+
+Shows the information pertaining to a count based trial. Shows location pin on a map if location was enabled for the experiment.
 
 ## Measurement
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial%20loc.png" width="300"/>
 
+Shows the information pertaining to a measurement trial. Shows location pin on a map if location was enabled for the experiment.
+
 ## Non-Negative Integer Count
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non-neg%20int%20count%20Trial.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non%20Negative%20Int%20Count%20Loc.png" width="300"/>
+
+Shows the information pertaining to a non-negative integer count trial. Shows location pin on a map if location was enabled for the experiment.
