@@ -12,8 +12,7 @@ Description and list of the items that need to be done and their current stage.
 [Current UI and their descriptions!](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
 
 ### UML Diagram
-UML diagram for our app.
-[UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML)
+[UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML) for our app.
 
 
 ### Storyboard
