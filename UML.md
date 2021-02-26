@@ -1,4 +1,4 @@
-![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/UML/UML.png)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/uml/UML.png)
 
 ## List of Classes
 - Experimenter
