@@ -1,10 +1,10 @@
 ## Table of Contents
-- [February 2, 2021](#sub-heading)
-- [February 16, 2021](#sub-heading)
-- [February 18, 2021](##February%2018,%202021)
-- [February 23, 2021](#sub-heading)
-- [February 25, 2021](#sub-heading)
-- [March 2, 2021](#sub-heading)
+- [March 2, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes/_edit#march-2-2021)
+- [February 25, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes/_edit#febraury-25-2021)
+- [February 23, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes/_edit#february-23-2021)
+- [February 18, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes/_edit#february-18-2021)
+- [February 16, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes/_edit#february-16-2021)
+- [February 2, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes/_edit#february-2-2021)
 
 <!-- toc -->
 
