@@ -1,3 +1,13 @@
+## Table of Contents
+- [February 2, 2021](#sub-heading)
+- [February 16, 2021](#sub-heading)
+- [February 18, 2021](##February%2018,%202021)
+- [February 23, 2021](#sub-heading)
+- [February 25, 2021](#sub-heading)
+- [March 2, 2021](#sub-heading)
+
+<!-- toc -->
+
 ## February 2, 2021
 Aaron asked if we were done part 1 and told us that we needed to be ready for next week.
 
@@ -48,7 +58,7 @@ We also decided it would be easiest to use one account for Figma.
 
 - Storyboard pages will be voted on as well. Same process as proposed classes (wiki will be created).
 
-Plan to meet on Thursday (Feb 16) at 2 pm
+Plan to meet on Thursday (Feb 18) at 2 pm
 
 ## February 18, 2021
 
