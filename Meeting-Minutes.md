@@ -105,7 +105,7 @@ Post TA meeting: Quickly discussed what everyone would do before Thursday
 
 - Everyone will begin organizing their stuff in the doc directory
 
-## Febraury 25, 2020
+## Febraury 25, 2021
 
 Just checked in with everyone, modified how the QR code worked in the storyboard due to a misunderstanding of its usage.
 
@@ -113,3 +113,49 @@ Modifications made to UML as discussed in the last meeting.
 
 Wiki page updated to be easier for grading (i.e. grouping deliverables under one section and creating a home page).
 
+## March 2, 2021
+
+Began meeting by reviewing Part 3 specs.
+
+After reviewing the specs, we went through the product backlog to start assigning roles.
+
+One thing we decided on is that before any pull request, you must have completed your javadocs
+and you must also have incorporated appropriate tests.
+
+Daniel also created the basic project template during the meeting.
+
+Then we met up with Aaron. Everyone went through and discussed what we did last week.
+
+We can expect feedback from Aaron this coming weekend (i.e. March 6th or 7th).
+There are no user stories that they expect to be completed, so just completed what we want to basically.
+
+All they expect for testing is unit testing and instance testing like they showed us for Junit.
+The only thing he specified was all model classes should have unit testing.
+
+He said that we could use GitHub testing and it would count as 'extra features' (i.e. good for marks).
+
+TA doesn't really care about being around for any planning. He'll look later in the meeting minutes.
+
+Gino will look into testing on GitHub and implement it if it's easy. 
+
+We began to assign user stories to people. The issues within the project have been arranged in a way such
+that we have the most pressing items at the top. We have assigned the tasks that we expect to be
+completed for Tuesday.
+
+If you are waiting for someone to work on something, then we decided you could just take over the item that
+needs to be done yourself. You also let that person know that you need that part done.
+
+Dan is going to research the geolocation & QR code components as he will likely take care of them in the future.
+
+We also discussed a few things about what we may try for in the next sprint (i.e. stat summary).
+
+Jordan will also create a table of contents this week for the meeting minutes so that it is easier to browse through them.
+
+### Action Items:
+- Everyone will work on their assigned user stories
+
+- Jordan will update the meeting minutes
+
+- Dan will begin to look into geolocation and QR code components.
+
+- Gino will look into adding tests to the repo
