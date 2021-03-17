@@ -1,5 +1,6 @@
 ## Table of Contents
-- [March 9, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#march-9)
+- [March 16, 2021]()
+- [March 9, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#march-9-2021)
 - [March 2, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#march-2-2021)
 - [February 25, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#febraury-25-2021)
 - [February 23, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#february-23-2021)
@@ -196,11 +197,11 @@ With Aaron, we went over everything we did last week. He still did not have any 
 
 ## March 16, 2021
 
-In our meeting before seeing Aaron, we discussed what we wanted to have done before Friday and delegated tasks as refelcted in the cards in our GitHub. 
+In our meeting before seeing Aaron, we discussed what we wanted to have done before Friday and delegated tasks as reflected in the cards in our GitHub. 
 The main highlights were finishing up stats, intent testing since we learned it after we had built a lot of
-screens, beginnnig to connect FireStore, and finishing user stories.
+screens, beginning to connect FireStore, and finishing user stories.
 Also decided we should meet Thursday at 4:30 to update the UML with all the changes everyone has made as
-we've encoutered roadblocks. We should also figure out which stories are done from eclass.
+we've encountered roadblocks. We should also figure out which stories are done from eclass.
 
 We also discussed the FAB button since it had caused a bug working on one of the branches.
 
