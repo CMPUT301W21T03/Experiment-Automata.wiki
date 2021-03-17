@@ -169,3 +169,27 @@ Jordan will also create a table of contents this week for the meeting minutes so
 - Dan will begin to look into geolocation and QR code components.
 
 - Gino will look into adding tests to the repo
+
+##March 16
+Small discussions about some of the code people added. Looked at how Gino built a large section of the UI to understand how he used fragments.
+
+Then went through how Firestore is set up to ensure everyone understood how the database looked and everyone agreed. Talked about when we will need to get/give data to firestore. Decided that it will 
+happen basically whenever we make/load something and have connection. If offline, we will update
+changes as soon as we get back online. For part 3, we will focus on assuming that we are always online.
+We want to try and make this a local app first and worry about firestore complications later.
+
+Also discussed how one of our biggest challenges will be passing data through screen changes.
+We decided we will want to pass stuff by reference as often as possible.
+
+Also went over some GitHub tests that ensure the build works before accepting a pull request.
+
+Hindle suggested zxing for QR codes and Dan wants to take it on.
+
+Firebase has a built in datatype for geopoints too which we can use for location.
+
+Also assigned tasks to everyone for the week.
+
+With Aaron, we went over everything we did last week. He still did not have any feedback for us.
+
+### Action items distributed in GitHub
+
