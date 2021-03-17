@@ -170,7 +170,7 @@ Jordan will also create a table of contents this week for the meeting minutes so
 
 - Gino will look into adding tests to the repo
 
-##March 16
+## March 16
 Small discussions about some of the code people added. Looked at how Gino built a large section of the UI to understand how he used fragments.
 
 Then went through how Firestore is set up to ensure everyone understood how the database looked and everyone agreed. Talked about when we will need to get/give data to firestore. Decided that it will 
