@@ -171,7 +171,7 @@ Jordan will also create a table of contents this week for the meeting minutes so
 
 - Gino will look into adding tests to the repo
 
-## March 9
+## March 9, 2021
 Small discussions about some of the code people added. Looked at how Gino built a large section of the UI to understand how he used fragments.
 
 Then went through how Firestore is set up to ensure everyone understood how the database looked and everyone agreed. Talked about when we will need to get/give data to firestore. Decided that it will 
@@ -194,7 +194,7 @@ With Aaron, we went over everything we did last week. He still did not have any 
 
 ### Action items distributed in GitHub
 
-## March 16
+## March 16, 2021
 
 In our meeting before seeing Aaron, we discussed what we wanted to have done before Friday and delegated tasks as refelcted in the cards in our GitHub. 
 The main highlights were finishing up stats, intent testing since we learned it after we had built a lot of
