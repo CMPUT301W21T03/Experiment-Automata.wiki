@@ -194,3 +194,29 @@ With Aaron, we went over everything we did last week. He still did not have any 
 
 ### Action items distributed in GitHub
 
+## March 16
+
+In our meeting before seeing Aaron, we discussed what we wanted to have done before Friday and delegated tasks as refelcted in the cards in our GitHub. 
+The main highlights were finishing up stats, intent testing since we learned it after we had built a lot of
+screens, beginnnig to connect FireStore, and finishing user stories.
+Also decided we should meet Thursday at 4:30 to update the UML with all the changes everyone has made as
+we've encoutered roadblocks. We should also figure out which stories are done from eclass.
+
+We also discussed the FAB button since it had caused a bug working on one of the branches.
+
+Next we met with Aaron. We went over everything with Aaron first and discussed what we did.
+
+For demo, we will just checkout the last commit before deadline on Friday to present.
+No target SDK version, just not too high or low. He has 29 or 30.
+For the MVP, just show the things we have completed.
+Ask Abram about how to handle stats for counts.
+Better to make the replies within the questions so that they're easy to delete.
+He said we should be able to reply to replies as well, but we should ask Abram.
+
+Aaron said that he can compile the Javadoc from the code.
+
+### Action Items
+- All of the cards have been delegated to explain what people will do.
+- There are also misc tasks like intent testing and UML that everyone will work on.
+- Meeting on Thursday, March 18 at 4:30.
+
