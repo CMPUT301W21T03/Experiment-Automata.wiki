@@ -2,7 +2,7 @@
 Experiment Automata uses a custom QR code content format to represent experiments, trials and trial results. The Experiment Automata QR codes contain strings that are split into fields. Content is packed into a string for ease of integration with [zxing](https://github.com/zxing/zxing) and [zxing embedded](https://github.com/journeyapps/zxing-android-embedded).
 
 ## Current Custom QR Format Specification
-This is the current specification for QR codes as they are currently implemented in the project. It currently only represents an Experiment.
+This is the current specification for QR codes as they are currently implemented in the project. It currently only represents an Experiment. Currently UUID is always set to the constant String "*FRAGMENT_CURRENT_FRAGMENT-ID*" since the calling activity currently represents the experiment ID as a constant. As such the UUID character offset length wont match the specification.
 Description | Content | Character offset
 ------------ | ------------- | -------------
 Automata header | "ATMA" | 0-3
