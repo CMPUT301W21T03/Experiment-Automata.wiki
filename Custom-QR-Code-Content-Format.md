@@ -2,7 +2,7 @@
 Experiment Automata uses a custom QR code content format to represent experiments, trials and trial results. The Experiment Automata QR codes contain strings that are split into fields. Content is packed into a string for ease of integration with [zxing](https://github.com/zxing/zxing) and [zxing embedded](https://github.com/journeyapps/zxing-android-embedded).
 
 ## Current Custom QR Format Specification
-This is the current specification for QR codes as they are currently implemented in the project. It only currently represents an Experiment.
+This is the current specification for QR codes as they are currently implemented in the project. It currently only represents an Experiment.
 Description | Content | Character offset
 ------------ | ------------- | -------------
 Automata header | "ATMA" | 0-3
