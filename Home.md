@@ -33,3 +33,7 @@ Also designates what needs to be done by each user.
 Who did what and when for each stage/deliverable. 
 [Workload Distributes with Category Layout](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Responsibilities-Layout)
 
+### QR Code format
+
+Description of Experiment Automata's QR code content format.
+[Custom QR Code Content Format](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Custom-QR-Code-Content-Format)
