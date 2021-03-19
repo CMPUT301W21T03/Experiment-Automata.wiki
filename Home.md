@@ -1,5 +1,10 @@
 Welcome to the Experiment-Automata wiki!
 
+# Part 3 Deliverables
+
+### UML Diagram
+[UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML) for our app.
+
 # Part 2 Deliverables
 
 ### Product Backlog
