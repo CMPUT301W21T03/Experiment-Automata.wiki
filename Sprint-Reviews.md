@@ -4,7 +4,7 @@ Justin: Stats functions are now fully written, tested, and integrated with the U
 
 ## Tuesday, March 16th, 2021
 
-Justin: Most basic functionality for statistics has been written, still pending work on quartiles and tests. Also need to implement stats with the UI.
+Justin: Most basic functionality for statistics has been written as has the CI for the UML diagram, still pending work on quartiles and tests. Also need to implement stats with the UI.
 
 ## Tuesday, March 9th, 2021
 
