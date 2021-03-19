@@ -22,7 +22,7 @@ The waiting review column can be ordered. Reviewers should start with the top mo
 
 ### Current Screenshots
 As of the project 3 submission deadline, 9 product backlog items were still in "to-do", 4 were "in-progress", and 28 were "complete". 
-![Screenshot as of 3/19/2021](https://i.imgur.com/l9tkjmx.jpg)
+![Screenshot as of 3/19/2021](https://i.imgur.com/h1IzeHm.png)
 
 ### Former Screenshots 
 Most pressing at the top and least pressing at the bottom.
