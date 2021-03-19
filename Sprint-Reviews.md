@@ -2,6 +2,7 @@
 
 * Justin: Stats functions are now fully written, tested, and integrated with the UI. Going to work on updating the UML diagram.
 * Jordan: Working on a fix for the search functionality so that it only returns the items appropriate to a certain screen.
+* Dan: Implemented preliminary QR View and basic unused Experiment Firestore interactions
 
 ## Tuesday, March 16th, 2021
 
@@ -12,8 +13,9 @@
 
 * Justin: Finished work on subscription class and experiment UI, beginning work on statistics. Also going to work on automating updating the UML diagram.
 * Jordan: Created a system to publish and un-publish experiments, had fragments update the display appropriately. Also worked on miscellaneous unit testing throughout.
+* Dan: Added UUID changes to User from the new changes in Experiments
 
 ## Tuesday, March 2nd, 2021
 
 * Justin: Working on the subscription class and experiment UI.
-* Jordan: Created a dialog to add/remove experiments and implemented it in the main activity 
+* Jordan: Created a dialog to add/remove experiments and implemented it in the main activity
