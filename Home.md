@@ -5,6 +5,10 @@ Welcome to the Experiment-Automata wiki!
 ### UML Diagram
 [UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML) for our app.
 
+## Sprint Reviews
+[Sprint Reviews](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Sprint-Reviews) detailing what we plan to work on at each meeting.
+[Issues](https://github.com/CMPUT301W21T03/Experiment-Automata/issues) for how the sprint reviews met to satisfy the requirements of the app.
+
 # Part 2 Deliverables
 
 ### Product Backlog
