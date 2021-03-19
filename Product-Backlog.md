@@ -20,7 +20,11 @@ The issues listed in the In-Progress column are not ordered. If an issue is bloc
 
 The waiting review column can be ordered. Reviewers should start with the top most issue. If something is a priority it can be moved to the top and should be reviewed next. 
 
-### Current Screenshots 
+### Current Screenshots
+As of the project 3 submission deadline, 11 product backlog items were still in "to-do", 5 were "in-progress", and 25 were "complete". 
+![Screenshot as of 3/19/2021](https://i.imgur.com/l9tkjmx.jpg)
+
+### Former Screenshots 
 Most pressing at the top and least pressing at the bottom.
 ![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/product_backlog_current_snip.PNG)
 ![Screenshot as 2/242/2021](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Product_Backlog_ScreenShots/p2.PNG)
