@@ -3,7 +3,7 @@
 * Justin: Stats functions are now fully written, tested, and integrated with the UI. Going to work on updating the UML diagram.
 * Jordan: Working on a fix for the search functionality so that it only returns the items appropriate to a certain screen.
 * Dan: Implemented preliminary QR View and basic unused Experiment Firestore interactions and updated UI mockup + storyboard sequences.
-* Giancarlo: Helped updating UML. Worked on integrating the ability to ignore trials.
+* pernudi: Helped updating UML. Worked on integrating the ability to ignore trials.
 * Nick: Integrated user profile with profile view fragment, added testing.
 * fbonilla: Worked on intent testing for the completed user stories. 
 
@@ -12,7 +12,7 @@
 * Justin: Most basic functionality for statistics has been written as has the CI for the UML diagram, still pending work on quartiles and tests. Also need to implement stats with the UI.
 * Jordan: Implemented the QuestionManager including unit testing, helped Fadi get the question and answer system working. Specifically, worked on the dialog for creating/editing questions and ensuring that the navigation activity properly updated the questionManager.
 * Dan: Got basic zxing and zxing-embedded functionality working
-* Giancarlo: I added a navigation to add a trial to an Experiment. I also started working on the statistics and chart features.
+* pernudi: I added a navigation to add a trial to an Experiment. I also started working on the statistics and chart features.
 * Nick: Work on user data persistence using SharedPreferences API
 * fbonilla: Building the main business logic for questions and replies along with making the displays and general layout. 
 
@@ -21,7 +21,7 @@
 * Justin: Finished work on subscription class and experiment UI, beginning work on statistics. Also going to work on automating updating the UML diagram.
 * Jordan: Created a system to publish and un-publish experiments, had fragments update the display appropriately. Also worked on miscellaneous unit testing throughout.
 * Dan: Added UUID changes to User from the new changes in Experiments
-* Giancarlo: Created navigation screens, which is how the app will function. It will have one activity with changing fragments. I implemented a fragment to view experiments (My experiments, Subscriptions, Published Experiments, and Search) and a temporary user profile fragment. Made an Experiment Manager class for 
+* pernudi: Created navigation screens, which is how the app will function. It will have one activity with changing fragments. I implemented a fragment to view experiments (My experiments, Subscriptions, Published Experiments, and Search) and a temporary user profile fragment. Made an Experiment Manager class for 
 * Started looking at data persistence options.
 * fbonilla: Built the ability to add and edit experiments along with building their views. 
 
@@ -29,6 +29,6 @@
 
 * Justin: Working on the subscription class and experiment UI.
 * Jordan: Created a dialog to add/remove experiments and implemented it in the main activity
-* Giancarlo: Created the stub user class and setup firebase. I also created a CI with GitHub actions to run on PRs which builds the app.
+* pernudi: Created the stub user class and setup firebase. I also created a CI with GitHub actions to run on PRs which builds the app.
 * Nick: Organized project priorities and planning.
 * fbonilla: Built all main stubs and started and architecture layout for the base of the application.  
