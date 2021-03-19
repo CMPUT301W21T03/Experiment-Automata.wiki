@@ -221,3 +221,30 @@ Aaron said that he can compile the Javadoc from the code.
 - There are also misc tasks like intent testing and UML that everyone will work on.
 - Meeting on Thursday, March 18 at 4:30.
 
+## March 18, 2021
+Reviewed what we had done since Tuesday since there are plenty of PRs. Gino and Justin made a PR for stats 
+stuff since they have most of that working (excluding some of the graphing).
+
+Dan worked on put/get for Firestore but we don't plan on integrating it for the Friday build since it could 
+easily add bugs and complications.
+
+Fadi worked on lots of Intent testing since we had learned about it later and still needed to implement it.
+
+Nick has been working on items related to the User. He expects Gino to review a PR tonight since Gino never sleeps because "sleep is for the weak".
+
+Jordan spent some time reviewing the way the search was working since it has to be refined to not 
+search every experiment in the database but only the ones appropriate to the current screen.
+
+We decided for any PRs until deadline, they will need to have UML updated, unit testing, and Javadoc finished.
+
+Next we went through the UML object by object to fix changes that had occured since we began developing
+and run into obstacles.
+
+### Action Items
+- Nick will finish off User stories
+- Fadi will finish up intent testing
+- Dan will continue working on ensuring that QR and firebase is ready to go after the deadline
+- Gino wil focus on trials and reviewing other work as it comes in for the deadline
+- Justin will finish up final stats stuff and help out with miscellaneous things for the deadline.
+- Jordan will work on ensuring the search bar only queries published experiments
+
