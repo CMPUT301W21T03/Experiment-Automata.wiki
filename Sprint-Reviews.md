@@ -2,7 +2,8 @@
 
 * Justin: Stats functions are now fully written, tested, and integrated with the UI. Going to work on updating the UML diagram.
 * Jordan: Working on a fix for the search functionality so that it only returns the items appropriate to a certain screen.
-* Dan: Implemented preliminary QR View and basic unused Experiment Firestore interactions
+* Dan: Implemented preliminary QR View and basic unused Experiment Firestore interactions and updated UI mockup + storyboard sequences.
+* Giancarlo: Helped updating UML. Worked on integrating the ability to ignore trials.
 
 ## Tuesday, March 16th, 2021
 
