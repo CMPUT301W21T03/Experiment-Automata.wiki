@@ -18,8 +18,8 @@
 - QRCodeManager
 
 ## Interfaces
-Graphable
-StatSummary 
+- Graphable
+- StatSummary 
 
 ## Enums
 - ExperimentType
