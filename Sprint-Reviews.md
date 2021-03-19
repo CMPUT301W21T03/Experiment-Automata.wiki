@@ -8,6 +8,7 @@
 
 * Justin: Most basic functionality for statistics has been written as has the CI for the UML diagram, still pending work on quartiles and tests. Also need to implement stats with the UI.
 * Jordan: Implemented the QuestionManager including unit testing, helped Fadi get the question and answer system working. Specifically, worked on the dialog for creating/editing questions and ensuring that the navigation activity properly updated the questionManager.
+* Dan: Got basic zxing and zxing-embedded functionality working
 
 ## Tuesday, March 9th, 2021
 
