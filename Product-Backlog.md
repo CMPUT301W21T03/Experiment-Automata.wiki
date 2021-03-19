@@ -21,7 +21,7 @@ The issues listed in the In-Progress column are not ordered. If an issue is bloc
 The waiting review column can be ordered. Reviewers should start with the top most issue. If something is a priority it can be moved to the top and should be reviewed next. 
 
 ### Current Screenshots
-As of the project 3 submission deadline, 11 product backlog items were still in "to-do", 5 were "in-progress", and 25 were "complete". 
+As of the project 3 submission deadline, 9 product backlog items were still in "to-do", 4 were "in-progress", and 28 were "complete". 
 ![Screenshot as of 3/19/2021](https://i.imgur.com/l9tkjmx.jpg)
 
 ### Former Screenshots 
