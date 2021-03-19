@@ -12,6 +12,8 @@ Welcome to the Experiment-Automata wiki!
 
 [Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects/1) detailing how the sprint reviews addressed the backlog. 
 
+## User Interface Mockups
+[User Interface Mockups](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
 
 # Part 2 Deliverables
 
