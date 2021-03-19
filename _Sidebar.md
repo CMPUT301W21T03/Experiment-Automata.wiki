@@ -2,6 +2,7 @@
 * [Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Product-Backlog)
 * [User Interface Mockups](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
 * [UML](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML)
+* [Sprint Reviews](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Sprint-Reviews)
 
 ## Other
 * [Meeting Minutes](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes)
