@@ -7,7 +7,11 @@ Welcome to the Experiment-Automata wiki!
 
 ## Sprint Reviews
 [Sprint Reviews](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Sprint-Reviews) detailing what we plan to work on at each meeting.
-[Issues](https://github.com/CMPUT301W21T03/Experiment-Automata/issues) for how the sprint reviews met to satisfy the requirements of the app.
+
+## Product Backlog
+
+[Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects/1) detailing how the sprint reviews addressed the backlog. 
+
 
 # Part 2 Deliverables
 
