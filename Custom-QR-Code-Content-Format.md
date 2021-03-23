@@ -13,15 +13,18 @@ This is the planned specification for future updates. This format is subject to 
 Type Case | Description | Content | Character offset 
 ------------ | ------------ | ------------- | -------------
  All | Automata header | "ATMA" | 0-3
- All | Type specifier | 'e','t','b','c' | 4
- e,t | Content UUID | UUID | 5-41
- b | Binomial result | 't','f' | 5
+ All | Experiment UUID | UUID | 4-40
+ All | Type specifier | 'e','t','b','c' | 41
+ b | Binomial result | '1','0' | 42
+ b,c,n  | Count Result | int | 42
+ m | Measurement Result | float | 42 
 
 #### Types
 Type Representation | Description
 ------------ | ------------
-e | Experiment
-t | Trial
+e | Experiment Only 
+m | Measurement Trial Record
 b | Binomial Trial Record
-c | Trial Count Record
+c | Count Trial Record
+n | Natural Trial Record
 
