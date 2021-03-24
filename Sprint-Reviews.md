@@ -1,10 +1,10 @@
 ## Tuesday March 23rd, 2021
-# `jdsteven`:
-# `jdvanden`:
-# `dchu`:
-# `pernudi`:
-# `nnissen`:
-# `fbonilla`:
+* `jdsteven`:
+* `jdvanden`:
+* `dchu`:
+* `pernudi`:
+* `nnissen`:
+* `fbonilla`:
 
 ## Thursday, March 18th, 2021
 
