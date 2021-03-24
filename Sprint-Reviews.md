@@ -4,7 +4,7 @@
 * `dchu`: QR generation was refactored and completed. Will complete Firestore experiment integration, will start working on barcode/QR code scanning
 * `pernudi`: Refactored the android project. Added the ability to edit a user's contact information.
 * `nnissen`:
-* `fbonilla`:
+* `fbonilla`:Working on location services with `jdsteven`. Building maps UI. 
 
 ## Thursday, March 18th, 2021
 
