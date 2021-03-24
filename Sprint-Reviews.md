@@ -1,5 +1,5 @@
 ## Tuesday March 23rd, 2021
-* `jdsteven`:
+* `jdsteven`: Working with fbonilla on the gelocation map UI. 
 * `jdvanden`:
 * `dchu`:
 * `pernudi`:
