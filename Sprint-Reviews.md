@@ -1,6 +1,6 @@
 ## Tuesday March 23rd, 2021
 * `jdsteven`: Working with fbonilla on the gelocation map UI. 
-* `jdvanden`:
+* `jdvanden`: Setting up Travis CI for testing, helping with other small tweaks like seeing users in questions/replies
 * `dchu`: QR generation was refactored and completed. Will complete Firestore experiment integration, will start working on barcode/QR code scanning
 * `pernudi`: Refactored the android project. Added the ability to edit a user's contact information. Made a link on the experimenter's name to go to a profile.
 * `nnissen`:
