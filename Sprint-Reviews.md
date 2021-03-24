@@ -1,6 +1,6 @@
 ## Tuesday March 23rd, 2021
 * `jdsteven`: Working with fbonilla on the gelocation map UI. 
-* `jdvanden`:
+* `jdvanden`: Adding user information to the screens and implementing Travis CI to the repo
 * `dchu`:
 * `pernudi`: Refactored the android project. Added the ability to edit a user's contact information.
 * `nnissen`:
