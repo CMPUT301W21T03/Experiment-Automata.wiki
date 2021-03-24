@@ -1,3 +1,11 @@
+## Tuesday March 23rd, 2021
+# `jdsteven`:
+# `jdvanden`:
+# `dchu`:
+# `pernudi`:
+# `nnissen`:
+# `fbonilla`:
+
 ## Thursday, March 18th, 2021
 
 * `jdsteven`: Stats functions are now fully written, tested, and integrated with the UI. Going to work on updating the UML diagram.
@@ -31,4 +39,4 @@
 * `jdvanden`: Created a dialog to add/remove experiments and implemented it in the main activity
 * `pernudi`: Created the stub user class and setup firebase. I also created a CI with GitHub actions to run on PRs which builds the app.
 * `nnissen`: Organized project priorities and planning.
-* `fbonilla`: Built all main stubs and started and architecture layout for the base of the application.  
+* `fbonilla`: Built all main stubs and started and architecture layout for the base of the application. 
