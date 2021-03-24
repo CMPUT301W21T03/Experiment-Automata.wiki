@@ -2,7 +2,7 @@
 * `jdsteven`: Working with fbonilla on the gelocation map UI. 
 * `jdvanden`:
 * `dchu`:
-* `pernudi`:
+* `pernudi`: Refactored the android project. Added the ability to edit a user's contact information.
 * `nnissen`:
 * `fbonilla`:
 
