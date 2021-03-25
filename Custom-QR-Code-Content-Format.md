@@ -13,7 +13,7 @@ This is the planned specification for future updates. This format is subject to 
 Type Case | Description | Content | Character offset 
 ------------ | ------------ | ------------- | -------------
  All | Automata header | "ATMA" | 0-3
- All | Experiment UUID | UUID | 4-40
+ All | Experiment UUID | UUID | 4-40 (l:36)
  All | Type specifier | 'e','t','b','c' | 41
  b | Binomial result | '1','0' | 42
  b,c,n  | Count Result | int | 42
