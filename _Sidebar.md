@@ -5,6 +5,12 @@
 * [User Interface Mockups](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
 * [Storyboard Sequences](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Storyboard-Sequences)
 
+## Part 3 Deliverables
+* [UML](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML)
+* [Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Product-Backlog)
+* [User Interface Mockups](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups)
+* [Storyboard Sequences](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Storyboard-Sequences)
+
 ## Other
 * [Meeting Minutes](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes)
 * [Responsibilities Layout](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Responsibilities-Layout)
