@@ -9,8 +9,8 @@ Type Case | Description | Content | Character offset
  All | Experiment UUID | UUID | 4-40 (l:36)
  All | Type specifier | 'e','t','b','c' | 41
  b | Binomial result | 't','f' | 42
- b,c,n  | Count Result | int | 42
- m | Measurement Result | float | 42 
+ b,c,n  | Count Result | int | 42:
+ m | Measurement Result | float | 42: 
 
 #### Types
 Type Representation | Description
