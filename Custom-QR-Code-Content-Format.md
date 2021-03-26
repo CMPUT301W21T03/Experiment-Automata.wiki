@@ -8,7 +8,7 @@ Type Case | Description | Content | Character offset
  All | Automata header | "ATMA" | 0-3
  All | Experiment UUID | UUID | 4-40 (l:36)
  All | Type specifier | 'e','t','b','c' | 41
- b | Binomial result | '1','0' | 42
+ b | Binomial result | 't','f' | 42
  b,c,n  | Count Result | int | 42
  m | Measurement Result | float | 42 
 
@@ -22,7 +22,7 @@ c | Count Trial Record
 n | Natural Trial Record
 
 ## OLD Custom QR Format Specification
-This is the old specification for QR codes as they are were implemented in part 3. It only represents an Experiment.  UUID is always set to the constant String "*FRAGMENT_CURRENT_FRAGMENT-ID*" since the calling activity currently represents the experiment ID as a constant. As such the UUID character offset length wont match the specification.
+This is the old specification for QR codes as they are were implemented in part 3. It only represents an Experiment. 
 Description | Content | Character offset
 ------------ | ------------- | -------------
 Automata header | "ATMA" | 0-3
