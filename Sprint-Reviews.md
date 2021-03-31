@@ -2,7 +2,7 @@
 * `jdsteven`: 
 * `jdvanden`: 
 * `dchu`: 
-* `pernudi`: 
+* `pernudi`: Fixed bug where edit button wouldn't appear on an owned experimentt.
 * `nnissen`: Worked with Dan on Firestore integration of Experiments, added firestore functionality for User class, fixed some bugs.
 * `fbonilla`:
 
