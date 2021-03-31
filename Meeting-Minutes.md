@@ -249,3 +249,58 @@ and run into obstacles.
 - Justin will finish up final stats stuff and help out with miscellaneous things for the deadline.
 - Jordan will work on ensuring the search bar only queries published experiments
 
+## March 23, 2021
+Went over a few PRs and merged them into main.
+Dan went over his additions for the QR code and discussed how it will continue to be implemented with trials as they are developed.
+
+Going forward, when you want to use QR for a trial there will be a dedicated button (i.e. not the FAB) that 
+will generate the QR code. We may also add the functionality to save the image. We also won't need a confirmation page from what we've seen on eclass.
+
+Firebase basic implementation is also created but will likely cause some issues so Dan and Nick will pair 
+program.
+
+We should ask about if geolocation is not enabled and someone creates a trial w/o a location but the owner says a location is needed, what happens to the old trial?
+
+We are also considering possibly using an API besides google for maps such as osmdroid. However, Nick volunteered to giving his credit card so that we can use the google map API. In the end, Fadi said that he
+would rather work with osmdroid so that's what we are going to go with.
+
+Our biggest priority at the moment is getting Firebase working so that we can begin testing other features that require firebase.
+
+Gino is presenting our project for when we meet with Aaron.
+
+Next we met with Aaron.
+
+He mentioned something to fix a bug with our unit testing to let a screen wait a bit before checking if it switched.
+
+We started with the demo of our app.
+
+Aaron needed our google.json file and Nick emailed it to him while presenting.
+
+small tweaks we noticed:
+we should update the owner of the experiment with their name on the screen.
+we should have the questions & replies show who asked/made the comment.
+
+Then we went over what we did.
+All worked on UML
+Gino worked on the ability to add trials and refactored the structure of our code.
+Nick worked on the user profiles and data persistence.
+Dan worked on QR code generation for trials & experiments. Also worked on firestore for experiments. He will finish up firestore integration and work on scanning barcodes/QR codes.
+Jordan worked on ensuring serach only worked with published experiments and added unit testing.
+Fadi worked on questions and Javadoc for the document, added unit testing for the managers, worked on intent testing for our project. Will work on location services for the coming week.
+Justin finished the stat stuff and got the UI working for it. Helped ignore trials. Also worked on documentation and took lead on UML.
+
+When we create an experiment, you can associate a location later.
+When viewing locations on the map, we just need to show pins.
+We will not allow a user to change an experiment from not accepting location to suddenly accepting it. (we should ask on the forum still).
+
+After Aaron, we talked about how to do data persistence. 
+For simple stuff we will use preferences
+We can either use room (SQLite) or use a file system with JSON stuff. JSON will be easier because of Java.
+We decided to go with the JSON file.
+
+Went over who will work on what in the coming week. 
+Dan will do QR stuff but mainly focus on Firestore. Nick and Dan will work on persistent data.
+Gino will work on ensuring profile info shares across the app. Fadi and Justin will work on Location.
+Jordan will work on getting CI working and helping Gino integrate user info across the app.
+
+
