@@ -1,7 +1,7 @@
 ## Tuesday March 30rd, 2021
 * `jdsteven`: 
 * `jdvanden`: 
-* `dchu`: 
+* `dchu`: Worked with Nick on Firestore put/get for Experiments. Implemented new QR format and refactored QR representation. Added QR Scanning and generation for all trial types.
 * `pernudi`: Fixed bug where edit button wouldn't appear on an owned experimentt.
 * `nnissen`: Worked with Dan on Firestore integration of Experiments, added firestore functionality for User class, fixed some bugs.
 * `fbonilla`:
