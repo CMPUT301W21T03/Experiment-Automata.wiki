@@ -304,4 +304,60 @@ Dan will do QR stuff but mainly focus on Firestore. Nick and Dan will work on pe
 Gino will work on ensuring profile info shares across the app. Fadi and Justin will work on Location.
 Jordan will work on getting CI working and helping Gino integrate user info across the app.
 
+## March 30, 2021
 
+At the moment, an experiment can be altered pretty much whenever but this should be refined based on what we need.
+
+We also have bugs scattered throughout the code we need to take care of. For example, editing the experiment goes away after it is created. We also need to wait until we get information from firebase.
+We can fix this by just starting on a different screen.
+
+To store questions in firebase, we will likely just serizalize them. We will create a collection in 
+firestore just for collections so that we can query based on UUID too. But there is a bit of confusion
+so Fadi, Jordan, and Nick will meet on Thursday to discuss the best way to do it.
+
+Nick and Dan will work on Trials this Friday.
+
+It also seems like the app becomes slower the more experiments it needs to load. But with more testing
+when there's no network, then the app freezes altogther.
+
+With QR codes, we currently don't have a button to scan for a specific experiment throughout, so we need
+to add that in but it sounds like that will be an easy fix. We will refer to the figma for styling it, but
+it likely will just go in the nav bar or at the bottom of the phone. There is documentation in our original
+storyboard that was overwritten when updating the storyboard for part 3. Dan will address this in the 
+coming week as well as introducing bar codes.
+
+We should also refactor trials and adjust it to follow more of a factory pattern like our other classes.
+
+There are also some issues with our FAB where we are able to only add one trial or sometimes none. The 
+issue may be from something that Fadi knows how to fix because a switch wasn't accounted for.
+
+There's a bug when asking for location if someone clicks 'do not show again' and if you press it,
+then it will no longer allow you to add trials. Gino may have fixed this during the meeting.
+
+To deal with active experiments, it seems like eclass creates experiments as active. You can choose to
+publish or unpublish it to determine if people can see/add to it. You then have a button to make the 
+experiment inactive that is only available once you've reached the minimum number of trials. If you
+make the inactive, then it is also permanently published. Gino said he will make a card for this in the
+backlog.
+
+We also talked about adding more reviewers in case all of them are currently working on one branch.
+
+At the moment, natural count is causing issues along with the edit button resulting in a nullObjectReference. The FAB also is not working on an experiment you created at times for counts.
+
+We also want to be aware of screen rotation and make sure nothing breaks if that happens.
+
+Next we met with Aaron and reviewed everything we did last week. He said for issues with Travis, if we
+can't get the issues to disappear but they work locally then to leave notes in the PRs.
+
+For the video, we should assign different functionality for each person to talk about and then edit that
+all together. We should introduce all the team members at the start of the video. Think of it as us trying
+to sell the app and show off all the features.
+
+For intent testing when we have to compare images, we can just leave a comment in the code about it.
+
+A likely cause of the issues with the FAB are current screen and fragment not being updated in the
+navigation activity.
+
+After the meeting, we talked about bugs more that were appearing and began putting them in as issues.
+
+We began to figure out the FAB button issue and it seems like it was mainly caused by the navigation activity not being updated.
