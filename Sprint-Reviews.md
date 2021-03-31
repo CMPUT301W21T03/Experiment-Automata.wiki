@@ -3,7 +3,7 @@
 * `jdvanden`: 
 * `dchu`: 
 * `pernudi`: 
-* `nnissen`:
+* `nnissen`: Worked with Dan on Firestore integration of Experiments, added firestore functionality for User class, fixed some bugs.
 * `fbonilla`:
 
 ## Tuesday March 23rd, 2021
@@ -11,7 +11,7 @@
 * `jdvanden`: Setting up Travis CI for testing, helping with other small tweaks like seeing users in questions/replies
 * `dchu`: QR generation was refactored and completed. Will complete Firestore experiment integration, will start working on barcode/QR code scanning
 * `pernudi`: Refactored the android project. Added the ability to edit a user's contact information. Made a link on the experimenter's name to go to a profile. Implemented the visual way to subscribe to an experiment.
-* `nnissen`:
+* `nnissen`: Setup testing data in Firestore and prepped for persistence, chased bugs.
 * `fbonilla`:Working on location services with `jdsteven`. Building maps UI. 
 
 ## Thursday, March 18th, 2021
