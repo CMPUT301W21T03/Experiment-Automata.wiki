@@ -1,3 +1,11 @@
+## Tuesday March 30rd, 2021
+* `jdsteven`: 
+* `jdvanden`: 
+* `dchu`: 
+* `pernudi`: 
+* `nnissen`:
+* `fbonilla`:
+
 ## Tuesday March 23rd, 2021
 * `jdsteven`: Working with fbonilla on the gelocation map UI. 
 * `jdvanden`: Setting up Travis CI for testing, helping with other small tweaks like seeing users in questions/replies
