@@ -4,7 +4,9 @@
 * `dchu`: Worked with Nick on Firestore put/get for Experiments. Implemented new QR format and refactored QR representation. Added QR Scanning and generation for all trial types.
 * `pernudi`: Fixed bug where edit button wouldn't appear on an owned experimentt.
 * `nnissen`: Worked with Dan on Firestore integration of Experiments, added firestore functionality for User class, fixed some bugs.
-* `fbonilla`:
+* `fbonilla`: Fixing bugs that come up along with changing the way experiments are displayed such the they occur in lexicographical order.
+              Fixed bugs that belong to test as well as added the ability to disable DB calls. 
+              Fixed Issue that come from tests improperly communicating with firestore.
 
 ## Tuesday March 23rd, 2021
 * `jdsteven`: Working with fbonilla on the gelocation map UI. 
