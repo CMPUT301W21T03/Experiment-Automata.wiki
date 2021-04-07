@@ -13,6 +13,7 @@ Type Case | Description | Content | Character offset
  m | Measurement Result | float | 42: 
 
 #### Types
+These are the types found in the "Type specifier" field in our Custom QR Code
 Type Representation | Description
 ------------ | ------------
 e | Experiment Only 
