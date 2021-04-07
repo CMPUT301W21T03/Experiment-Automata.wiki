@@ -1,4 +1,5 @@
 ## Table of Contents
+- [April 6, 2021]()
 - [March 30, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#march-30-2021)
 - [March 23, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#march-23-2021)
 - [March 18, 2021](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes#march-18-2021)
@@ -362,3 +363,49 @@ navigation activity.
 After the meeting, we talked about bugs more that were appearing and began putting them in as issues.
 
 We began to figure out the FAB button issue and it seems like it was mainly caused by the navigation activity not being updated.
+
+## April 6, 2021
+Spent the beginning talking about issues with our intent testing.
+We then were able to verify that when experiments become unpublished, other people no longer see them.
+
+We'll ask Aaron if we should implement travis even though it's erroring a lot. Aaron said not to worry
+about Travis CI.
+
+We still have to update the UML (specifically user manager is missing at the moment). and the storyboard.
+
+We are pretty much done the app, there may be a bug with our search but it's not replicable.
+
+We also have to plan out the demo. We will make a script for it and have one person record a video of the app and then everyone will do a voice over for a certain section.
+
+Jordan will create a script and create a rough draft of it.
+
+We tested out the scanning functionality together too and ensured that it works.
+
+Dan and Fadi found an issue with location and barcodes since barcodes didn't encode location. They decided
+to make it so that it will just use the user's current location.
+
+Gino will take care of recording for the video.
+
+Dan will update the storybaord.
+
+Aaron will go over the feedback with us during the meeting and send us an email.
+We all went over what we did in the last week for Aaron first.
+
+Feedback from Part 3:
+UML was inconsistent with the code (i.e. mismatched class names and datatypes, missing attributes in child 
+classes for trials. Also missed classes like exception).
+Some of the model classes didn't have tests (i.e. Reply needs tests for getter and setter). We need to add
+a test for every getter and setter in our code.
+There was some commented out code that should have been removed. We should ensure there are no unused
+classes.
+
+Since our unit testing is integrated in our intent testing, Aaron said we need to change it.
+He suggested we add a boolean to the constructor that says if we should upload to firestore.
+
+Jordan, Nick, and Fadi will communicate on who will refactor what tests via chat and issues.
+
+Jordan will ask if all usernames must be unique or if the ability to find UUID is enough.
+
+For the video, we will upload it on Youtube.
+
+We'll coordinate meeting after.
