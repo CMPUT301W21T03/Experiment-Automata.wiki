@@ -1,5 +1,5 @@
 ## Tuesday March 30rd, 2021
-* `jdsteven`: 
+* `jdsteven`: Completed work on geolocation map UI. Going to work on location intent tests and addressing other bugs (overflow, etc.). 
 * `jdvanden`: Travis CI is causing lots of issues due to our minsdk and its poor optimization for Android so work was still being done trying to set this up.
 * `dchu`: Worked with Nick on Firestore put/get for Experiments. Implemented new QR format and refactored QR representation. Added QR Scanning and generation for all trial types.
 * `pernudi`: Fixed bug where edit button wouldn't appear on an owned experimentt.
@@ -9,7 +9,7 @@
               Fixed Issue that come from tests improperly communicating with firestore.
 
 ## Tuesday March 23rd, 2021
-* `jdsteven`: Working with fbonilla on the gelocation map UI. 
+* `jdsteven`: Working with fbonilla on the geolocation map UI. 
 * `jdvanden`: Setting up Travis CI for testing, helping with other small tweaks like seeing users in questions/replies
 * `dchu`: QR generation was refactored and completed. Will complete Firestore experiment integration, will start working on barcode/QR code scanning
 * `pernudi`: Refactored the android project. Added the ability to edit a user's contact information. Made a link on the experimenter's name to go to a profile. Implemented the visual way to subscribe to an experiment.
