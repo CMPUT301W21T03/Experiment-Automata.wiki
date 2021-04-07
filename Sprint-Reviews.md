@@ -2,7 +2,7 @@
 * `jdsteven`: Completed location intent tests. Planning on working on finishing up UML diagram and video script/audio. 
 * `jdvanden`: Working on the script for the video. 
 * `dchu`: Updating storyboard pictures. 
-* `pernudi`: Creating video for final project. 
+* `pernudi`: Refactored our Trials and Experiments to be generics. Creating video for final project.
 * `nnissen`: Finishing off firebase and testing.
 * `fbonilla`: Finishing off firebase and testing. 
 
