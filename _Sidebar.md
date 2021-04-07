@@ -15,3 +15,4 @@
 * [Meeting Minutes](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Meeting-Minutes)
 * [Responsibilities Layout](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Responsibilities-Layout)
 * [Sprint Reviews](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Sprint-Reviews)
+* [Custom QR Code Format](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Custom-QR-Code-Content-Format)
