@@ -1,8 +1,8 @@
 ## Tuesday April 6th, 2021
-* `jdsteven`: 
-* `jdvanden`: 
-* `dchu`: 
-* `pernudi`: 
+* `jdsteven`: Completed location intent tests. Planning on working on finishing up UML diagram and video script/audio. 
+* `jdvanden`: Working on the script for the video. 
+* `dchu`: Updating storyboard pictures. 
+* `pernudi`: Creating video for final project. 
 * `nnissen`: 
 * `fbonilla`: 
 
