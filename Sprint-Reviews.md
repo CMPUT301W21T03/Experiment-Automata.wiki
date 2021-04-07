@@ -1,12 +1,21 @@
+## Tuesday April 6th, 2021
+* `jdsteven`: 
+* `jdvanden`: 
+* `dchu`: 
+* `pernudi`: 
+* `nnissen`: 
+* `fbonilla`: 
+
+
 ## Tuesday March 30rd, 2021
 * `jdsteven`: Completed work on geolocation map UI. Going to work on location intent tests and addressing other bugs (overflow, etc.). 
 * `jdvanden`: Travis CI is causing lots of issues due to our minsdk and its poor optimization for Android so work was still being done trying to set this up.
 * `dchu`: Worked with Nick on Firestore put/get for Experiments. Implemented new QR format and refactored QR representation. Added QR Scanning and generation for all trial types.
-* `pernudi`: Fixed bug where edit button wouldn't appear on an owned experimentt.
+* `pernudi`: Fixed bug where edit button wouldn't appear on an owned experiment.
 * `nnissen`: Worked with Dan on Firestore integration of Experiments, added firestore functionality for User class, fixed some bugs.
-* `fbonilla`: Fixing bugs that come up along with changing the way experiments are displayed such the they occur in lexicographical order.
+* `fbonilla`: Fixing bugs that come up along with changing the way experiments are displayed such that they occur in lexicographical order.
               Fixed bugs that belong to test as well as added the ability to disable DB calls. 
-              Fixed Issue that come from tests improperly communicating with firestore.
+              Fixed Issue that comes from tests improperly communicating with firestore.
 
 ## Tuesday March 23rd, 2021
 * `jdsteven`: Working with fbonilla on the geolocation map UI. 
