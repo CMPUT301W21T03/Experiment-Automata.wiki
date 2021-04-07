@@ -3,8 +3,8 @@
 * `jdvanden`: Working on the script for the video. 
 * `dchu`: Updating storyboard pictures. 
 * `pernudi`: Creating video for final project. 
-* `nnissen`: 
-* `fbonilla`: 
+* `nnissen`: Finishing off firebase and testing.
+* `fbonilla`: Finishing off firebase and testing. 
 
 
 ## Tuesday March 30rd, 2021
