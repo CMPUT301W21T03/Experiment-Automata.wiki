@@ -27,7 +27,8 @@ Interface that is used to search through experiments. A search query is performe
 Discussion page for a particular experiment. Contains questions and answers from users. The + button will add a new question. To answer a question, the user presses the reply button on the specific question.
 
 ## Add Question/Answer
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Question.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Question.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Reply.png" width="300"/>
 Dialog that appears when a question or answer is created.
 
 ## View Experiment (Experimenter)
