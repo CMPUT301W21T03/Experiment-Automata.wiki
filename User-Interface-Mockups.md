@@ -15,7 +15,7 @@ Lists all the current user's subscribed experiments. Shows the description, owne
 Lists all published experiments from all users. Shows the description, owner, and status of the experiment (colour-coded).
 
 ## Edit/Add Experiment
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Experiment.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Experiment.png" width="300"/>\
 Dialog appears when a new experiment is created or an existing experiment is modified. Description, the minimum number of trials, trial type, local, location logging and whether new trials are being accepted can all be specified here. Changes take effect after the ok button is pressed. No changes occur if the cancel button is pressed.
 
 ## Search Experiments
@@ -47,23 +47,27 @@ Page for viewing an experiment as an Owner. This page is a scrollView. Functiona
 Page with a map containing pins where all the trial locations, if location logging is enabled.
 
 ## Record Count-Based Trial
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Count-Based%20Trial.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Count%20Trial.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Count%20Trial%20Loc.png" width="300"/>
 Page for creating a new count-based trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Binomial Trial
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Binomial%20Trial.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Binomial%20Trial.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Binomial%20Trial%20Loc.png" width="300"/>
 Page for creating a new binomial trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Measurement Trial
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Measurement%20Trial.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Measurement%20Trial.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Measurement%20Trial%20Loc.png" width="300"/>
 Page for creating a new Measurement Trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Non-neg Int Count Trial
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Record%20Non-neg%20int%20count%20Trial.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20NaturalCount%20Trial%20Loc.png" width="300"/>\
 Page for creating a new non-negative integer count trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Make QR Code
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Make%20QR%20Code.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Natural%20Count%20Trial.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Make%20QR%20Code.png" width="300"/>
 Dialog that displays a QR code for sharing an experiment. QR code format is listed [here](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Custom-QR-Code-Content-Format).
 
 ## Scan QR/Barcode Code
@@ -78,28 +82,4 @@ Displays a users profile. Contains their username, email and phone number. The p
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Contact%20Info.png" width="300"/>\
 Dialog that appears when a person edits their own profile contact info.
 
-# Review Trial
 
-## Binomial
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Binomial%20Trial%20loc.png" width="300"/>
-
-Shows the information pertaining to a binomial trial. Shows location pin on a map if location was enabled for the experiment.
-
-## Count Based
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Count%20Based%20Trial%20loc.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/View%20Count-Based%20Trial.png" width="300"/>
-
-Shows the information pertaining to a count based trial. Shows location pin on a map if location was enabled for the experiment.
-
-## Measurement
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Measurement%20Trial%20loc.png" width="300"/>
-
-Shows the information pertaining to a measurement trial. Shows location pin on a map if location was enabled for the experiment.
-
-## Non-Negative Integer Count
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non-neg%20int%20count%20Trial.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Review%20Non%20Negative%20Int%20Count%20Loc.png" width="300"/>
-
-Shows the information pertaining to a non-negative integer count trial. Shows location pin on a map if location was enabled for the experiment.
