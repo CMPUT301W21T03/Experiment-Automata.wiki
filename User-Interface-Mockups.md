@@ -14,9 +14,14 @@ Lists all the current user's subscribed experiments. Shows the description, owne
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Published%20Experiments.png" width="300"/>\
 Lists all published experiments from all users. Shows the description, owner, and status of the experiment (colour-coded).
 
-## Edit/Add Experiment
+## Add Experiment
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Experiment.png" width="300"/>\
+Dialog appears when a new experiment is created  Description, the minimum number of trials, trial type, local, location logging and whether new trials are being accepted can all be specified here. Changes take effect after the ok button is pressed. No changes occur if the cancel button is pressed.
+
+## Edit Experiment
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Experiment.png" width="300"/>\
-Dialog appears when a new experiment is created or an existing experiment is modified. Description, the minimum number of trials, trial type, local, location logging and whether new trials are being accepted can all be specified here. Changes take effect after the ok button is pressed. No changes occur if the cancel button is pressed.
+An existing experiment is modified. Description, the minimum number of trials, local and whether new trials are being accepted can all be specified here. Changes take effect after the ok button is pressed. No changes occur if the cancel button is pressed.
+
 
 ## Search Experiments
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Search%20Experiments.png" width="300"/>\
