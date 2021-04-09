@@ -7,17 +7,17 @@ Welcome to the Experiment-Automata wiki!
 ### UML Diagram
 [UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML) for our app.
 
-## Sprint Reviews
+### Sprint Reviews
 [Sprint Reviews](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Sprint-Reviews) detailing what we plan to work on at each meeting.
 
-## Product Backlog
+### Product Backlog
 
 [Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects/1) detailing how the sprint reviews addressed the backlog. 
 
-## User Interface Mockups
+### User Interface Mockups
 [User Interface Mockups](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups) showing how the user interacts with our app
 
-## Storyboard Sequences 
+### Storyboard Sequences 
 [Storyboard Sequences](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Storyboard-Sequences)
 
 # Part 3 Deliverables
@@ -25,14 +25,14 @@ Welcome to the Experiment-Automata wiki!
 ### UML Diagram
 [UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML) for our app.
 
-## Sprint Reviews
+### Sprint Reviews
 [Sprint Reviews](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Sprint-Reviews) detailing what we plan to work on at each meeting.
 
-## Product Backlog
+### Product Backlog
 
 [Product Backlog](https://github.com/CMPUT301W21T03/Experiment-Automata/projects/1) detailing how the sprint reviews addressed the backlog. 
 
-## User Interface Mockups
+### User Interface Mockups
 [User Interface Mockups](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/User-Interface-Mockups) showing how the user interacts with our app
 
 ## Storyboard Sequences 
