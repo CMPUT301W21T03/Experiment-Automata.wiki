@@ -78,7 +78,7 @@ Dialog that displays a QR code for sharing an experiment. QR code format is list
 
 ## Scan QR/Barcode Code
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Scan%20QR%20Code.png" width="300"/>\
-Opens the native camera app of the user's phone to take a photo of the QR/Barcode. Barcodes can either be associated with a specific trial value or scanned to create a new trial based on the associated trial value. QR codes either bring you to the scanned experiment and create a trial based on the scanned content.
+Opens the native camera app of the user's phone to take a photo of the QR/Barcode. Barcodes can either be associated with a specific trial value or scanned to create a new trial based on the associated trial value. QR codes bring you to the scanned experiment and create a trial based on the scanned content.
 
 ## User Profile
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/User%20Profile.png" width="300"/>\
