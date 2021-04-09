@@ -1,5 +1,5 @@
-[View full image](https://raw.githubusercontent.com/CMPUT301W21T03/Experiment-Automata/main/doc/uml/UML.png)
-![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/uml/UML.png)
+[View full image](https://raw.githubusercontent.com/CMPUT301W21T03/Experiment-Automata/main/doc/uml/UML.svg)
+![](https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/uml/UML.svg)
 
 ## List of Classes
 - QuestionManager
