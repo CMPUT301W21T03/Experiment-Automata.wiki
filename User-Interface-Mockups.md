@@ -28,7 +28,7 @@ Discussion page for a particular experiment. Contains questions and answers from
 
 ## Add Question/Answer
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Question.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Reply.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Reply.png" width="300"/>\
 Dialog that appears when a question or answer is created.
 
 ## View Experiment (Experimenter)
@@ -49,22 +49,22 @@ Page with a map containing pins where all the trial locations, if location loggi
 
 ## Record Count-Based Trial
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Count%20Trial.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Count%20Trial%20Loc.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Count%20Trial%20Loc.png" width="300"/>\
 Page for creating a new count-based trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Binomial Trial
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Binomial%20Trial.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Binomial%20Trial%20Loc.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Binomial%20Trial%20Loc.png" width="300"/>\
 Page for creating a new binomial trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Measurement Trial
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Measurement%20Trial.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Measurement%20Trial%20Loc.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Measurement%20Trial%20Loc.png" width="300"/>\
 Page for creating a new Measurement Trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Non-neg Int Count Trial
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Natural%20Count%20Trial.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20NaturalCount%20Trial%20Loc.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20NaturalCount%20Trial%20Loc.png" width="300"/>\
 Page for creating a new non-negative integer count trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Make QR Code
@@ -76,6 +76,7 @@ Dialog that displays a QR code for sharing an experiment. QR code format is list
 Opens the native camera app of the user's phone to take a photo of the QR/Barcode.
 
 ## User Profile
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Edit%20Contact%20Info.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/User%20Profile.png" width="300"/>\
 Displays a users profile. Contains their username, email and phone number. The person who owns the profile can edit their own contact information by pressing the edit button.
 
