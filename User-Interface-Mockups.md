@@ -63,11 +63,11 @@ Page for creating a new binomial trial. When the confirm button is pressed, the 
 Page for creating a new Measurement Trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Record Non-neg Int Count Trial
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20NaturalCount%20Trial%20Loc.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Natural%20Count%20Trial.png" width="300"/>
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20NaturalCount%20Trial%20Loc.png" width="300"/>
 Page for creating a new non-negative integer count trial. When the confirm button is pressed, the trial will be submitted.
 
 ## Make QR Code
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Natural%20Count%20Trial.png" width="300"/>
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Make%20QR%20Code.png" width="300"/>
 Dialog that displays a QR code for sharing an experiment. QR code format is listed [here](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/Custom-QR-Code-Content-Format).
 
