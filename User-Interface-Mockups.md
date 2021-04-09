@@ -32,7 +32,7 @@ Discussion page for a particular experiment. Contains questions and answers from
 
 ## Add Question/Answer
 <img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Question.png" width="300"/>
-<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Reply.png" width="300"/>\
+<img src="https://github.com/CMPUT301W21T03/Experiment-Automata/blob/main/doc/Storyboard/Screens/Add%20Reply.png" width="300"/>
 Dialog that appears when a question or answer is created.
 
 ## View Experiment (Experimenter)
