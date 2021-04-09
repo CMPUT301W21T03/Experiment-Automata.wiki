@@ -1,6 +1,6 @@
 ## Friday April 9th, 2021
 
-* `everyone`: Group programming, testing, and bug crushing prior to delivery deadline.
+* `everyone`: Group programming, testing, and bug crushing prior to delivery deadline. Added region field to experiments.
 
 ## Tuesday April 6th, 2021
 * `jdsteven`: Completed location intent tests. Planning on working on finishing up UML diagram and video script/audio. 
