@@ -2,7 +2,7 @@ Welcome to the Experiment-Automata wiki!
 # Part 4 Deliverables
 
 ### Video Demo
-https://youtu.be/I7fxqJsjcz0
+<iframe width="560" height="315" src="https://www.youtube.com/embed/I7fxqJsjcz0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### UML Diagram
 [UML Diagram](https://github.com/CMPUT301W21T03/Experiment-Automata/wiki/UML) for our app.
