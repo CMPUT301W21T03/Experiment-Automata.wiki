@@ -3,11 +3,11 @@
 * `everyone`: Group programming, testing, and bug crushing prior to delivery deadline. Added region field to experiments.
 
 ## Tuesday April 6th, 2021
-* `jdsteven`: Completed location intent tests. Planning on working on finishing up UML diagram and video script/audio. 
+* `jdsteven`: Completed location intent tests. Planning on working on finishing up UML diagram and video script/audio.
 * `jdvanden`: Working on the script for the video. 
 * `dchu`: Added firestore integration for Trials, Added Barcode scanning/association/firestore, General bugfixes. Updating storyboard pictures. 
-* `pernudi`: Refactored our Trials and Experiments to be generics. Experiment details now show the min trials. Creating video for final project.
-* `nnissen`: Finishing off firebase and testing.
+* `pernudi`: Refactored our Trials and Experiments to be generics. Experiment details now show the min trials.
+* `nnissen`: Finishing off firebase and testing. Created video for final project.
 * `fbonilla`: Finishing off firebase and testing. 
 
 
